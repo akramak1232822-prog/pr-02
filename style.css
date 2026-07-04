@@ -1,0 +1,99 @@
+ body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: "Pappins", sans-serif;
+    color: #fff;
+
+    background: linear-gradient(45deg, #d485ac, #0fe3b5, #7b0dc4, #feea0e, #eb3d11);
+    background-size: 500% 500%;
+    animation: discoBg 6s infinite alternate ease-in-out;;
+
+ }
+ 
+@keyframes discoBg {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+  color: white;
+  text-shadow: 0 0 15px white;
+}
+
+
+#count {
+  font-size: 70px;
+  font-weight: bold;
+  margin: 20px 0;
+  color: white;
+  text-shadow: 0 0 30px white;
+}
+
+
+.buttons {
+  display: flex;
+  gap: 20px;
+}
+
+
+button {
+  padding: 12px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  color: #fff;
+  background: #111;
+
+   border: 3px solid transparent;
+  background-image: linear-gradient(#111, #111),
+    linear-gradient(45deg, red, yellow, lime, cyan, blue, magenta, red);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+
+  animation: rainbowGlow 3s infinite linear;
+  transition: 0.3s ease;
+}
+@keyframes rainbowGlow {
+  0% {
+    filter: drop-shadow(0 0 10px red);
+  }
+  20% {
+    filter: drop-shadow(0 0 10px yellow);
+  }
+  40% {
+    filter: drop-shadow(0 0 10px lime);
+  }
+  60% {
+    filter: drop-shadow(0 0 10px cyan);
+  }
+  80% {
+    filter: drop-shadow(0 0 10px blue);
+  }
+  100% {
+    filter: drop-shadow(0 0 10px magenta);
+  }
+}
+
+
+button:hover {
+  transform: scale(1.15);
+}
+button:active {
+  transform: scale(0.9);
+}
+ 
